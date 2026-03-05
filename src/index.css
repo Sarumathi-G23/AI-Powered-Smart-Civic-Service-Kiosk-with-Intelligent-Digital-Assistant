@@ -1,0 +1,44 @@
+:root {
+  --navy:    #0A1628;
+  --blue:    #1A6EFF;
+  --blue2:   #0F52CC;
+  --cyan:    #00C8FF;
+  --orange:  #FF6B2B;
+  --orange2: #FF8C42;
+  --gold:    #FFB800;
+  --green:   #00C864;
+  --white:   #F0F4FF;
+  --white2:  #C8D4F0;
+  --glass:   rgba(255,255,255,0.06);
+  --glass2:  rgba(255,255,255,0.12);
+  --border:  rgba(255,255,255,0.10);
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'DM Sans', 'Segoe UI', system-ui, sans-serif;
+  background: var(--navy);
+  color: var(--white);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 10px; }
+
+@keyframes fadeSlide {
+  from { opacity:0; transform:translateY(12px); }
+  to   { opacity:1; transform:translateY(0); }
+}
+@keyframes pulse-ring {
+  0%,100% { box-shadow: 0 0 20px rgba(255,107,43,0.4), 0 0 0 0 rgba(255,107,43,0.3); }
+  50%     { box-shadow: 0 0 25px rgba(255,107,43,0.5), 0 0 0 8px rgba(255,107,43,0); }
+}
+@keyframes blink {
+  0%,100% { opacity:1; } 50% { opacity:0.3; }
+}
+@keyframes successPop {
+  from { transform:scale(0); opacity:0; }
+  to   { transform:scale(1); opacity:1; }
+}

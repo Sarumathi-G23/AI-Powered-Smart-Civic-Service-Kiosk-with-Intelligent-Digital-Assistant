@@ -1,0 +1,36 @@
+/* ── Fixed background layers ── */
+.bg-layer {
+  position: fixed; inset: 0; z-index: -2; pointer-events: none;
+  background:
+    radial-gradient(ellipse 80% 60% at 10% 0%,  rgba(26,110,255,0.18) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 50% at 90% 100%, rgba(0,200,255,0.12)  0%, transparent 55%),
+    radial-gradient(ellipse 40% 40% at 50% 50%,  rgba(255,107,43,0.06) 0%, transparent 60%),
+    #0A1628;
+}
+.bg-grid {
+  position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(26,110,255,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(26,110,255,0.05) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+/* ── App shell ── */
+.app-shell {
+  position: relative; z-index: 1;
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  padding: 0 20px;
+  animation: fadeSlide 0.3s ease;
+}
+
+.main-content.with-nav {
+  padding-bottom: 96px;
+}
